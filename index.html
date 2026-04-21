@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkShield | Deteksi Phishing & Penipuan Link</title>
+    <meta name="description" content="Periksa keamanan link atau tautan sebelum Anda mengkliknya. Lindungi diri Anda dari serangan phishing dan penipuan online.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="flash-overlay">
+        <div id="flash-message"></div>
+    </div>
+    <div class="glow-bg"></div>
+    
+    <main class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-shield-halved"></i>
+                <span>Link<span>Shield</span></span>
+            </div>
+            <h1>Deteksi Link Phishing & Penipuan</h1>
+            <p class="subtitle">Lindungi data pribadi Anda dengan menganalisis keamanan tautan secara instan.</p>
+        </header>
+
+        <section class="input-section glass">
+            <div class="input-wrapper">
+                <i class="fas fa-link input-icon"></i>
+                <input type="text" id="url-input" placeholder="Tempelkan link di sini (contoh: https://google.com)" autocomplete="off">
+                <button id="scan-btn">
+                    <span>Scan Link</span>
+                    <i class="fas fa-bolt"></i>
+                </button>
+            </div>
+            <div class="quick-tips">
+                <span><i class="fas fa-info-circle"></i> Tips: Selalu periksa link dari SMS, WhatsApp, atau Email yang tidak dikenal.</span>
+            </div>
+        </section>
+
+        <section id="results-container" class="results-container">
+            <div id="placeholder" class="placeholder fade-in">
+                <div class="placeholder-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>Siap Melindungi Anda</h3>
+                <p>Masukkan URL di atas untuk memulai analisis keamanan mendalam.</p>
+            </div>
+            <div id="results-area"></div>
+        </section>
+
+        <section class="features">
+            <div class="feature-card glass">
+                <i class="fas fa-microchip"></i>
+                <h3>Analisis Heuristik</h3>
+                <p>Mendeteksi pola penipuan umum yang digunakan oleh penjahat siber.</p>
+            </div>
+            <div class="feature-card glass">
+                <i class="fas fa-user-shield"></i>
+                <h3>Privasi Terjamin</h3>
+                <p>Kami tidak menyimpan riwayat link yang Anda scan untuk alasan privasi.</p>
+            </div>
+            <div class="feature-card glass">
+                <i class="fas fa-clock"></i>
+                <h3>Hasil Instan</h3>
+                <p>Dapatkan laporan keamanan lengkap hanya dalam hitungan detik.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 LinkShield Technology. Dibuat untuk keamanan internet Indonesia.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
